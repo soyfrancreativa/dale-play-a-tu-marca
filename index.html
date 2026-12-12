@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DALE PLAY A TU MARCA · Workshop en vivo · @Soyfrancreativa</title>
+<meta name="claude:search" content="Landing page de un workshop en vivo para emprendedores sobre fotos, tomas y edición de video en CapCut con el celular. Muestra el temario, horarios por país, precio de preventa con cuenta regresiva, testimonios estilo chat y botones de reserva por WhatsApp. Diseño morado, magenta y amarillo con tipografía Montserrat.">
+<meta name="description" content="Workshop en vivo: fotos, tomas y edición en CapCut para que tu contenido se vea PRO con tu celular. Lunes 21 de diciembre de 2026, 3:00 pm hora Venezuela. Con @Soyfrancreativa.">
+<meta name="theme-color" content="#4B1178">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<!-- Open Graph (WhatsApp / Instagram / Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_VE">
+<meta property="og:title" content="DALE PLAY A TU MARCA · Workshop en vivo · 21 de diciembre">
+<meta property="og:description" content="Fotos, tomas y edición en CapCut para que tu contenido se vea PRO con tu celular. Con @Soyfrancreativa.">
+<meta property="og:url" content="https://soyfrancreativa.github.io/dale-play-a-tu-marca/">
+<meta property="og:image" content="https://soyfrancreativa.github.io/dale-play-a-tu-marca/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="DALE PLAY A TU MARCA · Workshop en vivo · 21 de diciembre · @Soyfrancreativa">
+<link rel="canonical" href="https://soyfrancreativa.github.io/dale-play-a-tu-marca/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --morado:#4B1178; --magenta:#E10FC5; --amarillo:#F7C928; --beige:#F7ECD9;
+    --crema:#F5EAD8; --oscuro:#3A2B3F; --suave:#5B4563; --lavanda:#F3E8F7;
+    --grad:linear-gradient(135deg,#4B1178 0%,#7A12A0 55%,#E10FC5 100%);
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--oscuro);background:var(--crema);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  img{max-width:100%;display:block;border-radius:var(--r)}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0;position:relative}
+  h1,h2,h3{line-height:1.12;font-weight:900;letter-spacing:-.01em}
+  h2{font-size:clamp(1.75rem,6.5vw,2.6rem);color:var(--morado);margin-bottom:18px}
+  h3{font-size:1.15rem;font-weight:800}
+  p{margin-bottom:14px}
+  .lead{font-size:1.1rem;color:var(--suave)}
+  .hl{background:linear-gradient(180deg,transparent 58%,var(--amarillo) 58%);padding:0 .12em}
+  .mg{color:var(--magenta)}
+  .dark{background:var(--grad);color:var(--crema)}
+  .dark h2{color:var(--crema)}
+  .dark .lead{color:var(--crema);opacity:.92}
+  .center{text-align:center}
+
+  /* Icono de sección (estilo Flaticon) */
+  .ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--lavanda);margin-bottom:16px;transform:rotate(-6deg)}
+  .ico svg{width:34px;height:34px}
+  .dark .ico{background:rgba(245,234,216,.14)}
+  .center .ico{margin-left:auto;margin-right:auto}
+
+  /* Botones */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--amarillo);color:var(--morado);font-weight:900;font-size:1.05rem;text-decoration:none;padding:17px 28px;border-radius:999px;box-shadow:0 6px 0 #c99d0f,0 14px 30px rgba(75,17,120,.25);transition:transform .15s, box-shadow .15s;text-transform:uppercase;letter-spacing:.02em;text-align:center}
+  .btn:hover{transform:translateY(-2px)}
+  .btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c99d0f}
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn-block{width:100%}
+  .btn-sub{display:block;margin-top:12px;font-size:.88rem;opacity:.85}
+
+  /* Espacios para imágenes */
+  .ph{background:#fff;border:2px dashed #cdbad6;border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--suave);font-size:.82rem;line-height:1.4;width:100%}
+  .ph b{display:block;color:var(--morado);font-size:1.05rem;font-weight:900;margin-bottom:4px}
+  .ph i{font-style:normal;display:block;margin-top:6px;max-width:34ch}
+  .ph-169{aspect-ratio:16/9}
+  .ph-34{aspect-ratio:3/4}
+  .ph-45{aspect-ratio:4/5}
+  .ph-11{aspect-ratio:1/1}
+
+  /* Barra de preventa */
+  .topbar{background:var(--amarillo);color:var(--morado);font-weight:800;font-size:.82rem;text-align:center;padding:8px 12px}
+  .topbar span{font-variant-numeric:tabular-nums}
+
+  /* Encabezado */
+  header{position:sticky;top:0;z-index:40;background:rgba(75,17,120,.96);backdrop-filter:blur(8px);color:var(--crema)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:.95rem}
+  .brand img{height:36px;width:auto;border-radius:0}
+  .hdr-btn{background:var(--amarillo);color:var(--morado);font-weight:900;text-decoration:none;padding:10px 16px;border-radius:999px;font-size:.8rem;text-transform:uppercase;white-space:nowrap}
+
+  /* Hero */
+  .hero{background:var(--grad);color:var(--crema);padding:48px 0 72px;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:28px;opacity:.18;pointer-events:none}
+  .hero::before{width:220px;height:220px;background:var(--amarillo);top:-60px;right:-70px;transform:rotate(18deg)}
+  .hero::after{width:160px;height:160px;border:14px solid var(--crema);bottom:40px;left:-80px;transform:rotate(-14deg)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(245,234,216,.14);border:1px solid rgba(245,234,216,.3);padding:7px 14px;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .live{width:9px;height:9px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 0 rgba(255,77,109,.7);animation:pulse 1.6s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,77,109,0)}100%{box-shadow:0 0 0 0 rgba(255,77,109,0)}}
+  .hero h1{font-size:clamp(2.7rem,13vw,5.4rem);margin:20px 0 6px;text-transform:uppercase;line-height:.95}
+  .hero h1 .play{display:inline-flex;align-items:center;gap:.12em;color:var(--amarillo)}
+  .hero h1 .tri{display:inline-block;width:.62em;height:.62em;background:var(--amarillo);clip-path:polygon(12% 0,100% 50%,12% 100%);animation:bump 2.4s ease-in-out infinite}
+  @keyframes bump{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+  .hero .sub{font-size:clamp(1.05rem,4.2vw,1.35rem);font-weight:600;max-width:34ch;margin:18px 0 24px}
+  .hero .sub strong{color:var(--amarillo)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .chip{display:flex;align-items:center;gap:8px;background:var(--crema);color:var(--morado);font-weight:800;font-size:.88rem;padding:10px 14px;border-radius:14px}
+  .chip svg{width:18px;height:18px;flex:none}
+  .hero-media{margin-top:36px;transform:rotate(-1.5deg)}
+  .hero-media .ph,.hero-media img{box-shadow:0 22px 50px rgba(0,0,0,.25)}
+  .hero-media img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:6px solid var(--crema)}
+
+  /* Cinta */
+  .ribbon{background:var(--amarillo);color:var(--morado);overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:900;text-transform:uppercase;font-size:.95rem;transform:rotate(-1.5deg);margin:-18px -10px 0;position:relative;z-index:2}
+  .ribbon .track{display:inline-block;animation:marquee 22s linear infinite}
+  .ribbon span{margin:0 18px}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+
+  /* Dolor */
+  .pain-quote{background:#fff;border-radius:var(--r);padding:22px;border-left:6px solid var(--magenta);font-size:1.15rem;font-weight:700;color:var(--morado);margin:20px 0}
+  .errors{display:grid;gap:12px;margin-top:22px;counter-reset:e}
+  .err{background:var(--beige);border-radius:var(--r);padding:16px 18px 16px 64px;position:relative;font-weight:600}
+  .err::before{counter-increment:e;content:counter(e);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:10px;background:var(--magenta);color:#fff;font-weight:900;display:grid;place-items:center}
+  .err small{display:block;font-weight:500;color:var(--suave);font-size:.9rem}
+  .ba{display:grid;gap:14px;margin-top:30px}
+  .ba .tag{display:inline-block;font-weight:900;font-size:.78rem;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:8px}
+  .ba-img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;box-shadow:0 12px 30px rgba(75,17,120,.18)}
+  .tag-a{background:var(--lavanda);color:var(--suave)}
+  .tag-b{background:var(--amarillo);color:var(--morado)}
+
+  /* Lo que te llevas */
+  .gets{display:grid;gap:14px;margin-top:26px}
+  .get{background:rgba(245,234,216,.1);border:1px solid rgba(245,234,216,.25);border-radius:var(--r);padding:18px;display:flex;gap:14px;align-items:flex-start}
+  .get .n{flex:none;width:44px;height:44px;border-radius:12px;background:var(--amarillo);color:var(--morado);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+  .get h3{color:#fff;margin-bottom:2px}
+  .get p{margin:0;font-size:.95rem;opacity:.9}
+  .formula{margin-top:28px;background:var(--crema);color:var(--morado);border-radius:var(--r);padding:20px;font-weight:900;text-align:center;font-size:clamp(1rem,4.4vw,1.3rem);line-height:1.5}
+  .formula .eq{color:var(--magenta)}
+
+  /* Fecha y horarios */
+  .when{display:grid;gap:12px;margin:22px 0}
+  .when div{background:var(--beige);border-radius:var(--r);padding:14px 16px;display:flex;gap:12px;align-items:center;font-weight:700}
+  .when svg{width:26px;height:26px;flex:none}
+  .when small{display:block;font-weight:500;color:var(--suave);font-size:.85rem}
+  .tz{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:8px}
+  .tz td{background:#fff;padding:12px 14px;vertical-align:middle;font-size:.92rem}
+  .tz td:first-child{border-radius:14px 0 0 14px;font-weight:900;color:var(--morado);white-space:nowrap;width:1%}
+  .tz td:last-child{border-radius:0 14px 14px 0;color:var(--suave)}
+  .tz tr.ve td{background:var(--amarillo);color:var(--morado)}
+  .tz tr.ve td:last-child{font-weight:800}
+
+  /* Pensum */
+  .mods{display:grid;gap:14px;margin-top:24px}
+  .mod{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 4px 0 var(--lavanda)}
+  .mod summary{list-style:none;cursor:pointer;padding:18px;display:flex;gap:14px;align-items:center}
+  .mod summary::-webkit-details-marker{display:none}
+  .mod .num{flex:none;width:52px;height:52px;border-radius:14px;background:var(--grad);color:#fff;font-weight:900;display:grid;place-items:center;font-size:1.3rem}
+  .mod .t{flex:1}
+  .mod .t h3{color:var(--morado)}
+  .mod .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .pill{font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--lavanda);color:var(--morado);text-transform:uppercase}
+  .pill.live-p{background:var(--magenta);color:#fff}
+  .mod .arrow{flex:none;width:28px;height:28px;border-radius:50%;background:var(--beige);display:grid;place-items:center;transition:transform .2s;color:var(--morado);font-weight:900}
+  .mod[open] .arrow{transform:rotate(45deg);background:var(--amarillo)}
+  .mod ul{list-style:none;padding:0 18px 18px 84px}
+  .mod li{position:relative;padding:6px 0 6px 22px;font-size:.95rem;color:var(--suave)}
+  .mod li::before{content:"";position:absolute;left:0;top:13px;width:10px;height:10px;background:var(--magenta);clip-path:polygon(0 0,100% 50%,0 100%)}
+  .mod li.prac{color:var(--morado);font-weight:800}
+  .mod li.prac::before{background:var(--amarillo);width:12px;height:12px;top:12px}
+  .extra{margin-top:18px;background:var(--lavanda);border-radius:var(--r);padding:18px;font-size:.95rem}
+  .extra strong{color:var(--morado)}
+
+  /* Qué necesitas */
+  .needs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+  .need{background:var(--beige);border-radius:var(--r);padding:20px 14px;text-align:center;font-weight:800;color:var(--morado)}
+  .need svg{width:42px;height:42px;margin:0 auto 10px}
+  .need small{display:block;font-weight:500;color:var(--suave);font-size:.82rem;margin-top:4px}
+  .need.no{grid-column:1/-1;background:#fff;color:var(--suave);font-weight:600}
+  .need.no s{color:var(--magenta);text-decoration-thickness:2px}
+
+  /* Profesora */
+  .prof{display:grid;gap:26px;align-items:center}
+  .prof-img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:6px solid var(--crema);box-shadow:0 22px 50px rgba(0,0,0,.25);transform:rotate(1.5deg)}
+  .handle{display:inline-block;background:var(--amarillo);color:var(--morado);font-weight:900;padding:6px 14px;border-radius:999px;margin-bottom:12px;text-decoration:none}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+  .stat{background:rgba(245,234,216,.12);border:1px solid rgba(245,234,216,.25);border-radius:var(--r);padding:16px;text-align:center}
+  .stat b{display:block;font-size:2.2rem;font-weight:900;color:var(--amarillo);line-height:1}
+  .stat span{font-size:.85rem;font-weight:600}
+
+  /* Testimonios estilo chat */
+  .chat{background:var(--beige);border-radius:24px;padding:18px 14px;margin-top:24px;display:flex;flex-direction:column;gap:12px}
+  .chat-head{display:flex;align-items:center;gap:10px;padding:0 6px 10px;border-bottom:1px solid #e6d6bf;font-weight:800;color:var(--morado);font-size:.92rem}
+  .chat-head small{display:block;font-weight:500;color:var(--suave);font-size:.75rem}
+  .dot-on{width:10px;height:10px;border-radius:50%;background:#25D366}
+  .bubble{background:#fff;border-radius:4px 18px 18px 18px;padding:12px 14px 8px;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.06);position:relative}
+  .bubble:nth-child(odd){align-self:flex-end;background:#E9F9DC;border-radius:18px 4px 18px 18px}
+  .bubble .who{font-weight:800;font-size:.82rem;color:var(--magenta);margin-bottom:2px}
+  .bubble p{margin:0;font-size:.95rem}
+  .bubble .tm{text-align:right;font-size:.7rem;color:#8a7a90;margin-top:4px}
+  .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:8px;margin-top:26px;align-items:center}
+  .work img,.work video{width:100%;height:auto;display:block;border-radius:var(--r);box-shadow:0 12px 30px rgba(75,17,120,.18)}
+  .w-img{aspect-ratio:4/5;object-fit:cover}
+  .w-vid{position:relative}
+  .w-vid video{aspect-ratio:9/16;object-fit:cover;background:var(--morado);border:4px solid var(--magenta)}
+  .snd{position:absolute;right:8px;bottom:8px;width:36px;height:36px;border-radius:12px;border:0;background:rgba(75,17,120,.85);color:#fff;display:grid;place-items:center;cursor:pointer}
+  .snd svg{width:20px;height:20px}
+  .snd:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
+
+  /* Precio */
+  .price-card{color:var(--oscuro);background:#fff;border-radius:28px;padding:28px 22px;text-align:center;box-shadow:0 10px 0 var(--magenta),0 30px 60px rgba(75,17,120,.25);max-width:520px;margin:28px auto 0;position:relative}
+  .badge{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--magenta);color:#fff;font-weight:900;font-size:.8rem;text-transform:uppercase;padding:7px 16px;border-radius:999px;white-space:nowrap}
+  .price-old{font-size:1.4rem;font-weight:800;color:var(--suave)}
+  .price-old s{text-decoration-color:var(--magenta);text-decoration-thickness:3px}
+  .price-now{font-size:clamp(4.5rem,24vw,7rem);font-weight:900;color:var(--morado);line-height:1;margin:4px 0}
+  .price-now sup{font-size:.45em;vertical-align:.6em}
+  .price-note{font-weight:700;color:var(--magenta);margin-bottom:18px}
+  .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 22px}
+  .cd div{background:var(--grad);color:#fff;border-radius:14px;padding:10px 4px}
+  .cd b{display:block;font-size:1.7rem;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.1}
+  .cd span{font-size:.68rem;text-transform:uppercase;font-weight:700;letter-spacing:.05em}
+  .cd-label{font-size:.85rem;font-weight:800;color:var(--suave);text-transform:uppercase;margin-bottom:8px}
+  .pay{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0 6px}
+  .pay span{background:var(--lavanda);color:var(--morado);font-weight:800;padding:8px 14px;border-radius:12px;font-size:.88rem}
+  .incl{list-style:none;text-align:left;margin:18px 0 22px;display:grid;gap:8px}
+  .incl li{padding-left:30px;position:relative;font-weight:600;font-size:.95rem}
+  .incl li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:7px;background:var(--amarillo);color:var(--morado);font-weight:900;display:grid;place-items:center;font-size:.8rem}
+  .timeline{display:grid;gap:8px;margin-top:22px;text-align:left;font-size:.9rem}
+  .timeline div{display:flex;justify-content:space-between;gap:10px;background:var(--beige);border-radius:12px;padding:10px 14px;font-weight:700}
+  .timeline div.on{background:var(--amarillo);color:var(--morado)}
+  .timeline div.off{opacity:.5;text-decoration:line-through}
+
+  /* FAQ */
+  .faq{display:grid;gap:10px;margin-top:22px}
+  .faq details{background:#fff;border-radius:var(--r);padding:0 18px}
+  .faq summary{cursor:pointer;list-style:none;padding:18px 34px 18px 0;font-weight:800;color:var(--morado);position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--magenta);font-weight:900}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{padding-bottom:18px;margin:0;color:var(--suave)}
+
+  /* Cierre */
+  .final{text-align:center;padding:80px 0}
+  .final h2{font-size:clamp(1.75rem,6.5vw,2.6rem)}
+
+  /* Pie */
+  footer{background:var(--oscuro);color:var(--crema);padding:40px 0 110px;font-size:.9rem}
+  .foot{display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center}
+  .foot-logo{width:150px;height:auto;border-radius:0}
+  .foot nav{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+  .foot a{color:var(--amarillo);font-weight:700;text-decoration:none}
+  .privacy{background:var(--lavanda);padding:0}
+  .privacy details{padding:0}
+  .privacy summary{cursor:pointer;list-style:none;padding:22px 0;font-weight:900;color:var(--morado);font-size:1.05rem;display:flex;justify-content:space-between;align-items:center}
+  .privacy summary::-webkit-details-marker{display:none}
+  .privacy summary::after{content:"+";font-size:1.6rem;color:var(--magenta)}
+  .privacy details[open] summary::after{content:"–"}
+  .privacy .txt{padding-bottom:40px;color:var(--suave);font-size:.95rem}
+  .privacy .txt h3{color:var(--morado);margin:20px 0 8px;font-size:1rem}
+  .privacy .txt ul{padding-left:20px;margin-bottom:12px}
+  .privacy .txt li{margin-bottom:4px}
+
+  /* Botón flotante */
+  .float{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;display:flex;justify-content:center;transform:translateY(140%);transition:transform .3s}
+  .float.show{transform:none}
+  .float .btn{width:100%;max-width:440px;background:#25D366;color:#fff;box-shadow:0 6px 0 #179446,0 12px 30px rgba(0,0,0,.25);padding:15px 20px;font-size:.98rem}
+
+  /* Aparición */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+  .rv.in{opacity:1;transform:none}
+
+  @media (min-width:760px){
+    section{padding:96px 0}
+    .hero{padding:72px 0 110px}
+    .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+    .hero-media{margin-top:0}
+    .errors{grid-template-columns:1fr 1fr}
+    .ba{grid-template-columns:1fr 1fr}
+    .gets{grid-template-columns:1fr 1fr}
+    .when{grid-template-columns:repeat(3,1fr)}
+    .needs{grid-template-columns:repeat(3,1fr)}
+    .need.no{grid-column:auto}
+    .prof{grid-template-columns:.85fr 1.15fr;gap:48px}
+    .chat{padding:24px}
+    .bubble{max-width:75%}
+    .work{gap:22px;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1fr)}
+    .w-vid video{border-width:6px}
+    .snd{width:44px;height:44px;right:12px;bottom:12px}
+    .float{left:auto;right:24px;bottom:24px}
+    .float .btn{width:auto}
+    footer{padding-bottom:40px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .rv{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG de íconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4B1178"/><stop offset="1" stop-color="#E10FC5"/></linearGradient>
+  </defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="m15.5 10.5 6-3.5v10l-6-3.5z"/></symbol>
+</svg>
+
+<div class="topbar" id="topbar">🔥 Precio especial de preventa termina en <span id="tb-cd">—</span></div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Franyeli Gutiérrez · @Soyfrancreativa">
+      <img src="img/logo-g-blanco.png" width="225" height="256" alt="">
+      <span>@Soyfrancreativa</span>
+    </a>
+    <a class="hdr-btn" href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener">Reservar</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i class="live"></i> Workshop en vivo · Online</span>
+      <h1>Dale <span class="play"><i class="tri" aria-hidden="true"></i>Play</span><br>a tu marca</h1>
+      <p class="sub">Fotos, tomas y edición en CapCut para que tu contenido se vea <strong>PRO</strong> con tu celular.</p>
+      <div class="chips">
+        <span class="chip"><svg><use href="#i-cal"/></svg>Lunes 21 de diciembre</span>
+        <span class="chip"><svg><use href="#i-clock"/></svg>3:00 a 5:00 pm (Venezuela)</span>
+        <span class="chip"><svg><use href="#i-video"/></svg>Google Meet</span>
+      </div>
+      <a class="btn" href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quiero mi cupo</a>
+      <span class="btn-sub">Escríbeme <strong>PLAY</strong> por WhatsApp y te aparto tu lugar</span>
+    </div>
+    <div class="hero-media">
+      <img src="img/hero-fran.jpg" width="1254" height="1254" alt="Franyeli Gutiérrez, @Soyfrancreativa, tomando una foto con su cámara y sonriendo" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="track">
+  <span>▶ Fotos que venden</span><span>✦</span><span>▶ Tomas que atrapan</span><span>✦</span><span>▶ CapCut sin miedo</span><span>✦</span><span>▶ Solo con tu celular</span><span>✦</span>
+  <span>▶ Fotos que venden</span><span>✦</span><span>▶ Tomas que atrapan</span><span>✦</span><span>▶ CapCut sin miedo</span><span>✦</span><span>▶ Solo con tu celular</span><span>✦</span>
+</div></div>
+
+<!-- EL DOLOR -->
+<section id="dolor">
+  <div class="wrap">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><rect x="5" y="12" width="38" height="28" rx="7" fill="url(#gi)"/><path d="M17 12l3-5h8l3 5" stroke="#4B1178" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="26" r="8" fill="#F5EAD8"/><path d="M20.5 29c1-1.3 2.2-2 3.5-2s2.5.7 3.5 2" stroke="#4B1178" stroke-width="2" stroke-linecap="round"/><circle cx="21.5" cy="24" r="1.2" fill="#4B1178"/><circle cx="26.5" cy="24" r="1.2" fill="#4B1178"/></svg></div>
+    <h2 class="rv">Tu producto es buenísimo… pero en fotos se ve <span class="hl">“normalito”</span> 😩</h2>
+    <p class="lead rv">Le pones horas, cariño y calidad a lo que vendes. Lo subes a redes… y se ve barato. Mientras tanto, otros con menos calidad venden más. ¿Por qué? Porque <strong>se ven mejor</strong>.</p>
+    <div class="pain-quote rv">No es tu producto. Es cómo se ve. Y tus clientes compran primero con los ojos. 👀</div>
+    <p class="rv">Estos son los 5 errores que hacen que tus clientes sigan de largo:</p>
+    <div class="errors">
+      <div class="err rv">Fotos oscuras o con luz amarilla<small>Tu producto pierde color, textura y brillo.</small></div>
+      <div class="err rv">Fondos desordenados<small>El ojo se va a todo… menos a lo que vendes.</small></div>
+      <div class="err rv">Fotos y videos movidos o borrosos<small>Se pierde la confianza en un segundo.</small></div>
+      <div class="err rv">Videos sin gancho en los primeros segundos<small>Si no atrapas rápido, pasan al siguiente.</small></div>
+      <div class="err rv">Filtros exagerados<small>Tu marca deja de verse real y profesional.</small></div>
+    </div>
+    <div class="ba">
+      <div class="rv"><span class="tag tag-a">Antes</span><img class="ba-img" src="img/antes.jpg" width="1080" height="1350" loading="lazy" alt="Antes: llavero de capibara en su empaque, foto con reflejos del plástico y fondo poco cuidado"></div>
+      <div class="rv"><span class="tag tag-b">Después ✨</span><img class="ba-img" src="img/despues.jpg" width="1080" height="1350" loading="lazy" alt="Después: el mismo llavero de capibara fuera del empaque, con buena luz, fondo desenfocado y el producto como protagonista"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LA SOLUCIÓN -->
+<section class="dark" id="solucion">
+  <div class="wrap">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><rect x="6" y="18" width="36" height="24" rx="5" fill="#F7C928"/><rect x="4" y="12" width="40" height="9" rx="4" fill="#E10FC5"/><path d="M24 12v30" stroke="#4B1178" stroke-width="3"/><path d="M24 12c-3-6-11-7-11-2s8 2 11 2Zm0 0c3-6 11-7 11-2s-8 2-11 2Z" fill="#F5EAD8"/></svg></div>
+    <h2 class="rv">Dale play: sales del workshop con tu contenido <span class="mg" style="color:var(--amarillo)">listo para publicar</span> 🎬</h2>
+    <p class="lead rv">DALE PLAY A TU MARCA es un workshop en vivo de 2 horas para emprendedores que venden productos o servicios y quieren que su marca se vea profesional en redes, sin cámara profesional y sin complicarse.</p>
+    <div class="gets">
+      <div class="get rv"><span class="n">1</span><div><h3>1 foto lista para publicar</h3><p>Tomada por ti durante el workshop.</p></div></div>
+      <div class="get rv"><span class="n">1</span><div><h3>1 video corto editado</h3><p>Grabado y editado por ti en CapCut, en vivo.</p></div></div>
+      <div class="get rv"><span class="n">∞</span><div><h3>La fórmula para repetirlo cada semana</h3><p>Para que nunca más te quedes en blanco.</p></div></div>
+      <div class="get rv"><span class="n">▶</span><div><h3>Práctica en vivo, nada de teoría aburrida</h3><p>Manos a la obra en los módulos 2, 3 y 4.</p></div></div>
+      <div class="get rv"><span class="n">⏺</span><div><h3>Grabación de la sesión</h3><p>Para repasar cuando quieras.</p></div></div>
+      <div class="get rv"><span class="n">★</span><div><h3>Certificado de participación</h3><p>Al terminar el workshop.</p></div></div>
+    </div>
+    <div class="formula rv">Buena foto <span class="eq">+</span> buena toma <span class="eq">+</span> buena edición <span class="eq">=</span> CONFIANZA 💜</div>
+  </div>
+</section>
+
+<!-- FECHA Y HORARIOS -->
+<section id="horario">
+  <div class="wrap">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><rect x="5" y="9" width="38" height="34" rx="8" fill="url(#gi)"/><rect x="5" y="9" width="38" height="10" rx="5" fill="#E10FC5"/><path d="M15 5v8M33 5v8" stroke="#3A2B3F" stroke-width="3.5" stroke-linecap="round"/><text x="24" y="37" text-anchor="middle" font-family="Montserrat,Arial" font-weight="900" font-size="15" fill="#F7C928">21</text></svg></div>
+    <h2 class="rv">Anótalo ya: lunes 21 de diciembre 📅</h2>
+    <div class="when">
+      <div class="rv"><svg style="color:var(--magenta)"><use href="#i-cal"/></svg><span>Lunes 21 de diciembre de 2026<small>Un solo encuentro, en vivo</small></span></div>
+      <div class="rv"><svg style="color:var(--magenta)"><use href="#i-clock"/></svg><span>3:00 a 5:00 pm, hora Venezuela<small>Máximo 2 horas</small></span></div>
+      <div class="rv"><svg style="color:var(--magenta)"><use href="#i-video"/></svg><span>Online por Google Meet<small>Queda grabado para los inscritos</small></span></div>
+    </div>
+    <p class="rv"><strong>¿Estás en otro país?</strong> Busca tu hora local:</p>
+    <table class="tz rv">
+      <tr><td>1:00 – 3:00 pm</td><td>México (centro), Guatemala, Costa Rica, El Salvador, Nicaragua, Honduras</td></tr>
+      <tr><td>2:00 – 4:00 pm</td><td>Colombia, Perú, Ecuador, Panamá, Cuba</td></tr>
+      <tr class="ve"><td>3:00 – 5:00 pm</td><td>Venezuela, Bolivia, República Dominicana, Puerto Rico</td></tr>
+      <tr><td>4:00 – 6:00 pm</td><td>Chile, Argentina, Uruguay, Paraguay, Brasil (Brasilia)</td></tr>
+      <tr><td>8:00 – 10:00 pm</td><td>España (península)</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- PENSUM -->
+<section id="pensum" style="background:var(--lavanda)">
+  <div class="wrap">
+    <div class="ico rv" style="background:#fff"><svg viewBox="0 0 48 48" fill="none"><path d="M6 10c6-2 12-1 18 3v28c-6-4-12-5-18-3z" fill="#E10FC5"/><path d="M42 10c-6-2-12-1-18 3v28c6-4 12-5 18-3z" fill="#4B1178"/><path d="M29 20l6 3.5-6 3.5z" fill="#F7C928"/></svg></div>
+    <h2 class="rv">5 módulos, 2 horas, cero relleno 🚀</h2>
+    <p class="lead rv">Toca cada módulo para ver todo lo que vas a aprender.</p>
+    <div class="mods">
+      <details class="mod rv" open>
+        <summary><span class="num">1</span><span class="t"><h3>Tu marca merece verse PRO</h3><span class="meta"><span class="pill">10 min</span></span></span><span class="arrow">+</span></summary>
+        <ul>
+          <li>Por qué un buen producto se ve barato en una mala foto</li>
+          <li>Los 5 errores que espantan a tus clientes en redes</li>
+          <li>La fórmula: buena foto + buena toma + buena edición = confianza</li>
+        </ul>
+      </details>
+      <details class="mod rv">
+        <summary><span class="num">2</span><span class="t"><h3>Fotos que venden, sin cámara profesional</h3><span class="meta"><span class="pill">30 min</span><span class="pill live-p">Práctica en vivo</span></span></span><span class="arrow">+</span></summary>
+        <ul>
+          <li>Luz natural: tu mejor aliada y es gratis</li>
+          <li>Fondo limpio que no robe protagonismo</li>
+          <li>Encuadre y ángulos que hacen ver PRO cualquier producto o servicio</li>
+          <li>Fotos para feed, historias y catálogo de WhatsApp</li>
+          <li>Retoque rápido y gratuito en el celular, sin filtros exagerados</li>
+          <li class="prac">Práctica en vivo: toma 1 foto aplicando la fórmula</li>
+        </ul>
+      </details>
+      <details class="mod rv">
+        <summary><span class="num">3</span><span class="t"><h3>Tomas que atrapan</h3><span class="meta"><span class="pill">30 min</span><span class="pill live-p">Práctica en vivo</span></span></span><span class="arrow">+</span></summary>
+        <ul>
+          <li>Graba en vertical 9:16: así te ven tus clientes</li>
+          <li>Los 4 planos que necesitas: general, detalle, en acción y hablando a cámara</li>
+          <li>Movimientos de cámara suaves con la mano, sin equipos caros</li>
+          <li>Clips cortos de 5 a 10 segundos: la materia prima de todo reel</li>
+          <li>Audio claro y cómo grabarte hablando sin miedo</li>
+          <li class="prac">Práctica en vivo: graba tus 4 tomas base</li>
+        </ul>
+      </details>
+      <details class="mod rv">
+        <summary><span class="num">4</span><span class="t"><h3>CapCut sin miedo</h3><span class="meta"><span class="pill">40 min</span><span class="pill live-p">Práctica en vivo</span></span></span><span class="arrow">+</span></summary>
+        <ul>
+          <li>Tour rápido: dónde está todo y qué es gratis</li>
+          <li>Importa tus tomas y arma tu video en la línea de tiempo</li>
+          <li>Cortes limpios: quita silencios, errores y lo que sobra</li>
+          <li>Textos que atrapan en los primeros 3 segundos</li>
+          <li>Subtítulos automáticos con estilo de marca</li>
+          <li>Música, volumen y transiciones que se ven profesionales</li>
+          <li>Exporta en la calidad correcta para Instagram, TikTok y WhatsApp</li>
+          <li class="prac">Práctica en vivo: edita tu primer video completo</li>
+        </ul>
+      </details>
+      <details class="mod rv">
+        <summary><span class="num">5</span><span class="t"><h3>Tu primer contenido, listo</h3><span class="meta"><span class="pill">10 min</span></span></span><span class="arrow">+</span></summary>
+        <ul>
+          <li>Revisión rápida: ¿tu foto y tu video ya se ven PRO?</li>
+          <li>El reto de 7 días para crear contenido sin quedarte en blanco</li>
+          <li>Cierre y preguntas</li>
+        </ul>
+      </details>
+    </div>
+    <div class="extra rv"><strong>🎁 Extra:</strong> también verás otras herramientas gratuitas: retoque de fotos en el celular y bancos gratuitos de música e imágenes para complementar tu contenido.</div>
+  </div>
+</section>
+
+<!-- QUÉ NECESITAS -->
+<section id="necesitas">
+  <div class="wrap center">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><rect x="13" y="3" width="22" height="42" rx="6" fill="url(#gi)"/><rect x="16" y="9" width="16" height="28" rx="2" fill="#F5EAD8"/><path d="M21 18l8 5-8 5z" fill="#E10FC5"/><circle cx="24" cy="41" r="1.8" fill="#F7C928"/></svg></div>
+    <h2 class="rv">¿Qué necesitas? Casi nada 📱</h2>
+    <div class="needs">
+      <div class="need rv"><svg viewBox="0 0 48 48" fill="none"><rect x="13" y="3" width="22" height="42" rx="6" stroke="#4B1178" stroke-width="3"/><circle cx="24" cy="39" r="2" fill="#E10FC5"/></svg>Tu celular<small>El que ya tienes</small></div>
+      <div class="need rv"><svg viewBox="0 0 48 48" fill="none"><rect x="5" y="5" width="38" height="38" rx="10" fill="#3A2B3F"/><path d="M15 17l18 14M15 31l18-14" stroke="#F5EAD8" stroke-width="4" stroke-linecap="round"/></svg>CapCut instalado<small>Versión gratuita</small></div>
+      <div class="need no rv">Y nada más: <s>cámara profesional</s> · <s>equipos caros</s> · <s>programas pagos</s></div>
+    </div>
+  </div>
+</section>
+
+<!-- LA PROFESORA -->
+<section class="dark" id="profesora">
+  <div class="wrap prof">
+    <div class="rv"><img class="prof-img" src="img/profesora.jpg" width="900" height="1200" loading="lazy" alt="Franyeli Gutiérrez, @Soyfrancreativa, sonriendo con una laptop en la mano en su estudio de clases en vivo"></div>
+    <div>
+      <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><path d="M24 6 3 16l21 10 21-10z" fill="#F7C928"/><path d="M11 21v10c0 3 6 7 13 7s13-4 13-7V21l-13 6z" fill="#E10FC5"/><path d="M45 16v12" stroke="#F5EAD8" stroke-width="3" stroke-linecap="round"/></svg></div>
+      <h2 class="rv">Hola, soy Fran y vamos a darle play juntos 💜</h2>
+      <a class="handle rv" href="https://www.instagram.com/soyfrancreativa" target="_blank" rel="noopener">@Soyfrancreativa</a>
+      <p class="rv"><strong>Franyeli Gutiérrez</strong>, diseñadora gráfica y publicista venezolana. Enseño IA + Canva y marketing a emprendedores que quieren que su marca se vea tan buena como realmente es.</p>
+      <div class="stats rv">
+        <div class="stat"><b>+200</b><span>emprendedores formados</span></div>
+        <div class="stat"><b>+80</b><span>horas de capacitación en vivo</span></div>
+      </div>
+      <p class="rv">Mis clases son prácticas, cercanas y con mucha energía: no te suelto hasta que lo logras.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios">
+  <div class="wrap">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><path d="M6 10a5 5 0 0 1 5-5h20a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H17l-8 6v-6H11a5 5 0 0 1-5-5z" fill="url(#gi)"/><path d="M18 21a5 5 0 0 1 5-5h14a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5h-1v6l-7-6h-6a5 5 0 0 1-5-5z" fill="#F7C928"/><circle cx="26" cy="26" r="1.6" fill="#4B1178"/><circle cx="31" cy="26" r="1.6" fill="#4B1178"/><circle cx="36" cy="26" r="1.6" fill="#4B1178"/></svg></div>
+    <h2 class="rv">Lo que dicen quienes ya le dieron play 💬</h2>
+    <div class="chat rv">
+      <div class="chat-head"><span class="dot-on"></span><div>Alumnos de @Soyfrancreativa<small>en línea</small></div></div>
+      <div class="bubble"><div class="who">Génesis Navarro</div><p>Excelente, me gustó su dedicación, está al pendiente de todo, me gusta porque no es solo dictar un curso y ya, sino que de verdad le pone empeño y se logra lo que queremos aprender</p><div class="tm">✓✓</div></div>
+      <div class="bubble"><div class="who">Dalvys Vanessa Fernández</div><p>Me encantó la capacitación! Además de divertida estuvo muy completa y didáctica, información clara y concisa para aplicar de una! 💜💪🏻 lo recomiendo a otros emprendedores</p><div class="tm">✓✓</div></div>
+      <div class="bubble"><div class="who">Antonieta Boada</div><p>La profesora es súper empática, amable y cariñosa, atenta a todas y cada una en todo momento. Realmente se nota el interés para que todas aprendieramos todos los contenidos. Super satisfecha, gracias por la paciencia y su ética profesional.</p><div class="tm">✓✓</div></div>
+      <div class="bubble"><div class="who">@kattheecas17</div><p>Excelente capacitación. Esperando se pueda extender el conocimiento… Aprendí mucho. Y espero que esa energía que sentía durante el tiempo de la capacitación me lleve a lograr mis objetivos.</p><div class="tm">✓✓</div></div>
+      <div class="bubble"><div class="who">@mbelkis_55</div><p>Excelente capacitación 👏👍</p><div class="tm">✓✓</div></div>
+    </div>
+    <div class="work">
+      <img class="w-img rv" src="img/muestra-1.jpg" width="1080" height="1350" loading="lazy" alt="Foto de producto hecha por un alumno: agenda de ahorro rosada con billetes">
+      <div class="w-vid rv">
+        <video id="wvid" src="img/muestra-video.mp4" poster="img/muestra-video-poster.jpg" width="360" height="640" autoplay muted loop playsinline preload="metadata" aria-label="Video de producto hecho por un alumno: set de bolígrafos"></video>
+        <button type="button" class="snd" id="snd" aria-label="Activar sonido" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="x" d="m17 9 5 6m0-6-5 6"/><path class="w" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" style="display:none"/></svg></button>
+      </div>
+      <img class="w-img rv" src="img/muestra-2.jpg" width="1080" height="1350" loading="lazy" alt="Foto de producto hecha por un alumno: panettones con chispas de chocolate">
+    </div>
+  </div>
+</section>
+
+<!-- PRECIO -->
+<section class="dark" id="precio">
+  <div class="wrap center">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><path d="M4 24 22 6h18a2 2 0 0 1 2 2v18L24 44a3 3 0 0 1-4 0L4 28a3 3 0 0 1 0-4Z" fill="#F7C928"/><circle cx="33" cy="15" r="3.5" fill="#4B1178"/><path d="M19 22l8 8" stroke="#E10FC5" stroke-width="3.5" stroke-linecap="round"/></svg></div>
+    <h2 class="rv">Todo esto por menos de lo que cuesta una sesión de fotos 🤯</h2>
+    <div class="price-card rv">
+      <span class="badge" id="badge">Precio de preventa</span>
+      <div class="price-old" id="price-old"><s>$15</s></div>
+      <div class="price-now" id="price-now"><sup>$</sup>10</div>
+      <div class="price-note" id="price-note">Solo hasta el viernes 18 de diciembre</div>
+      <div id="cd-box">
+        <div class="cd-label" id="cd-label">La preventa termina en</div>
+        <div class="cd" aria-live="polite">
+          <div><b id="cd-d">00</b><span>días</span></div>
+          <div><b id="cd-h">00</b><span>horas</span></div>
+          <div><b id="cd-m">00</b><span>min</span></div>
+          <div><b id="cd-s">00</b><span>seg</span></div>
+        </div>
+      </div>
+      <ul class="incl">
+        <li>Workshop en vivo de 2 horas por Google Meet</li>
+        <li>1 foto lista + 1 video editado por ti</li>
+        <li>La fórmula semanal y el reto de 7 días</li>
+        <li>Grabación de la sesión</li>
+        <li>Certificado de participación</li>
+      </ul>
+      <a class="btn btn-block" id="cta-price" href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Reservar con PLAY</a>
+      <div class="pay"><span>Pago móvil</span><span>Binance</span><span>Efectivo</span></div>
+      <p style="font-size:.88rem;color:var(--suave);margin:8px 0 0">Se cancela por pago móvil, Binance o efectivo. Te paso los datos por WhatsApp y te confirmo tu cupo.</p>
+      <div class="timeline" id="timeline">
+        <div data-end="2026-12-18T23:59:59-04:00"><span>Preventa · hasta el 18 de dic.</span><span>$10</span></div>
+        <div data-end="2026-12-20T23:59:59-04:00"><span>Últimos días · 18 al 20 de dic.</span><span>$15</span></div>
+        <div><span>20 de dic. · cierre de inscripciones</span><span>🔒</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="ico rv"><svg viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="12" fill="url(#gi)"/><path d="M18 18a6 6 0 1 1 8.5 5.5c-1.6.8-2.5 2-2.5 3.5v1" stroke="#F5EAD8" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="35" r="2.4" fill="#F7C928"/></svg></div>
+    <h2 class="rv">¿Dudas? Te las resuelvo de una 🙌</h2>
+    <div class="faq">
+      <details class="rv"><summary>¿Necesito cámara profesional?</summary><p>No. Todo se hace con tu celular.</p></details>
+      <details class="rv"><summary>¿CapCut es gratis?</summary><p>Sí. Trabajamos con la versión gratuita de CapCut.</p></details>
+      <details class="rv"><summary>¿Dónde es el workshop?</summary><p>Online y en vivo por Google Meet. Además, queda grabado para los inscritos. El enlace de acceso te llega por WhatsApp después de confirmar tu pago.</p></details>
+      <details class="rv"><summary>¿Dan certificado?</summary><p>Sí, recibes un certificado de participación.</p></details>
+      <details class="rv"><summary>¿Hasta cuándo puedo inscribirme?</summary><p>Preventa a $10 hasta el viernes 18 de diciembre. Últimos días de inscripción del 18 al 20 de diciembre a $15. El 20 de diciembre cierran las inscripciones.</p></details>
+      <details class="rv"><summary>¿Cómo reservo y cancelo?</summary><p>Escríbeme la palabra <strong>PLAY</strong> por WhatsApp al <a href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><strong>0422-8822885</strong></a>. Ahí recibes los datos de pago móvil o Binance (o coordinamos en efectivo) y te confirmo tu cupo.</p></details>
+      <details class="rv"><summary>Mi negocio es de servicios, ¿me sirve?</summary><p>¡Claro! Es para emprendedores que venden productos o servicios. Lo que aprendes aplica a cualquier marca que quiera verse profesional en redes.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="dark final">
+  <div class="wrap">
+    <div class="ico rv" style="margin-left:auto;margin-right:auto"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" fill="#F7C928"/><path d="M19 15l14 9-14 9z" fill="#4B1178"/></svg></div>
+    <h2 class="rv">Tu marca ya es buena. Es hora de que <span style="color:var(--amarillo)">se vea así</span> ✨</h2>
+    <p class="lead rv" style="max-width:40ch;margin:0 auto 28px">Lunes 21 de diciembre · 3:00 pm hora Venezuela · En vivo por Google Meet</p>
+    <a class="btn rv" href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Dale play a tu marca</a>
+    <span class="btn-sub rv">Escribe <strong>PLAY</strong> al +58 422 882 2885</span>
+  </div>
+</section>
+
+<!-- POLÍTICA DE PRIVACIDAD -->
+<div class="privacy" id="privacidad">
+  <div class="wrap">
+    <details id="priv-details">
+      <summary>Política de Privacidad</summary>
+      <div class="txt">
+        <p>En @Soyfrancreativa cuidamos tus datos como cuidamos tu marca: con respeto y sin letra pequeña.</p>
+        <h3>Qué datos pedimos al inscribirte</h3>
+        <p>Solo los necesarios para apartar tu cupo y darte acceso al workshop: tu nombre, tu número de WhatsApp, tu correo electrónico y el comprobante de tu pago.</p>
+        <h3>Para qué usamos tus datos</h3>
+        <ul>
+          <li>Confirmar tu inscripción y tu pago.</li>
+          <li>Enviarte el enlace de acceso al workshop y los recordatorios.</li>
+          <li>Compartirte el material del workshop y el reto de 7 días.</li>
+          <li>Avisarte de próximos cursos y talleres de @Soyfrancreativa, solo si tú quieres seguir recibiendo esa información.</li>
+        </ul>
+        <h3>Lo que nunca hacemos</h3>
+        <ul>
+          <li>No vendemos, alquilamos ni compartimos tus datos con terceros.</li>
+          <li>No publicamos tu número, tu correo ni tu comprobante de pago.</li>
+          <li>No te agregamos a grupos ni listas sin tu permiso.</li>
+        </ul>
+        <h3>Fotos, videos y testimonios</h3>
+        <p>Durante el workshop practicaremos con fotos y videos. Nada de tu trabajo, tu imagen o tu testimonio se publica en redes o en esta página sin tu autorización previa y expresa. Si en algún momento autorizaste su uso, puedes retirar ese permiso cuando quieras escribiéndonos.</p>
+        <h3>Grabación de la sesión</h3>
+        <p>La sesión quedará grabada y se avisará al inicio. La grabación es solo para los inscritos y no se comparte públicamente con la imagen de los participantes sin su permiso.</p>
+        <h3>Tus derechos</h3>
+        <p>Puedes pedir en cualquier momento ver, corregir o eliminar tus datos de nuestra lista de inscritos, y dejar de recibir mensajes. Solo escríbenos por WhatsApp al +58 422 882 2885 y lo hacemos sin preguntas incómodas.</p>
+        <h3>Seguridad</h3>
+        <p>Tus datos se guardan únicamente en los canales de @Soyfrancreativa (WhatsApp y correo) y solo los maneja Franyeli Gutiérrez para fines del workshop.</p>
+        <p><strong>Al inscribirte en DALE PLAY A TU MARCA aceptas esta política de privacidad.</strong></p>
+      </div>
+    </details>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="img/logo-blanco.png" width="512" height="512" loading="lazy" alt="Franyeli Gutiérrez">
+    <nav>
+      <a href="https://www.instagram.com/soyfrancreativa" target="_blank" rel="noopener">@Soyfrancreativa</a>
+      <a href="#privacidad" id="priv-link">Política de Privacidad</a>
+      <a href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+    <p style="margin:0;opacity:.75">© 2026 Franyeli Gutiérrez · @Soyfrancreativa</p>
+  </div>
+</footer>
+
+<div class="float" id="float">
+  <a class="btn" href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Reservar por WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var PRE = new Date('2026-12-18T23:59:59-04:00').getTime();
+  var CLOSE = new Date('2026-12-20T23:59:59-04:00').getTime();
+  var $ = function(id){return document.getElementById(id)};
+  var pad = function(n){return String(n).padStart(2,'0')};
+
+  function render(){
+    var now = Date.now();
+    var target = now < PRE ? PRE : CLOSE;
+    var diff = Math.max(0, target - now);
+    var d = Math.floor(diff/864e5), h = Math.floor(diff/36e5)%24, m = Math.floor(diff/6e4)%60, s = Math.floor(diff/1e3)%60;
+    $('cd-d').textContent = pad(d); $('cd-h').textContent = pad(h); $('cd-m').textContent = pad(m); $('cd-s').textContent = pad(s);
+    var short = (d>0? d+'d ' : '') + pad(h)+'h '+pad(m)+'m '+pad(s)+'s';
+
+    if (now < PRE){
+      $('tb-cd').textContent = short;
+    } else if (now < CLOSE){
+      $('badge').textContent = 'Últimos días de inscripción';
+      $('price-old').style.display = 'none';
+      $('price-now').innerHTML = '<sup>$</sup>15';
+      $('price-note').textContent = 'Del 18 al 20 de diciembre';
+      $('cd-label').textContent = 'Las inscripciones cierran en';
+      $('topbar').innerHTML = '⏳ Últimos días: inscripciones cierran en <span>'+short+'</span>';
+    } else {
+      $('badge').textContent = 'Inscripciones cerradas';
+      $('price-old').style.display = 'none';
+      $('price-now').innerHTML = '<sup>$</sup>15';
+      $('price-note').textContent = 'Las inscripciones cerraron el 20 de diciembre';
+      $('cd-box').style.display = 'none';
+      $('topbar').style.display = 'none';
+    }
+    var rows = document.querySelectorAll('#timeline div'), marked = false;
+    rows.forEach(function(r){
+      var end = r.dataset.end ? new Date(r.dataset.end).getTime() : null;
+      r.classList.remove('on','off');
+      if (end && now > end) r.classList.add('off');
+      else if (!marked){ r.classList.add('on'); marked = true; }
+    });
+  }
+  render(); setInterval(render, 1000);
+
+  // Botón flotante al hacer scroll
+  var fl = $('float');
+  function onScroll(){ fl.classList.toggle('show', window.scrollY > 600); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Abrir la política al tocar el enlace
+  $('priv-link').addEventListener('click', function(){ $('priv-details').open = true; });
+  if (location.hash === '#privacidad') $('priv-details').open = true;
+
+  // Sonido del video
+  var v = $('wvid'), sb = $('snd');
+  if (v && sb){
+    sb.addEventListener('click', function(){
+      v.muted = !v.muted; if (!v.muted) { var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); }
+      sb.setAttribute('aria-pressed', String(!v.muted));
+      sb.setAttribute('aria-label', v.muted ? 'Activar sonido' : 'Silenciar');
+      sb.querySelector('.x').style.display = v.muted ? '' : 'none';
+      sb.querySelector('.w').style.display = v.muted ? 'none' : '';
+    });
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+  }
+
+  // Animación de aparición
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>

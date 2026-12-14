@@ -534,7 +534,7 @@
     <h2 class="rv">Todo esto por menos de lo que cuesta una sesión de fotos 🤯</h2>
     <div class="price-card rv">
       <span class="badge" id="badge">Precio de preventa</span>
-      <div class="price-old" id="price-old"><s>$15</s></div>
+      <div class="price-old" id="price-old"><s>$10</s></div>
       <div class="price-now" id="price-now"><sup>$</sup>9</div>
       <div class="price-note" id="price-note">Solo hasta el viernes 18 de diciembre</div>
       <div id="cd-box">
@@ -558,7 +558,7 @@
       <p style="font-size:.88rem;color:var(--suave);margin:8px 0 0">Se cancela por pago móvil, Binance o efectivo. Te paso los datos por WhatsApp y te confirmo tu cupo.</p>
       <div class="timeline" id="timeline">
         <div data-end="2026-12-18T23:59:59-04:00"><span>Preventa · hasta el 18 de dic.</span><span>$9</span></div>
-        <div data-end="2026-12-20T23:59:59-04:00"><span>Últimos días · 18 al 20 de dic.</span><span>$15</span></div>
+        <div data-end="2026-12-20T23:59:59-04:00"><span>Últimos días · 18 al 20 de dic.</span><span>$10</span></div>
         <div><span>20 de dic. · cierre de inscripciones</span><span>🔒</span></div>
       </div>
     </div>
@@ -575,7 +575,7 @@
       <details class="rv"><summary>¿CapCut es gratis?</summary><p>Sí. Trabajamos con la versión gratuita de CapCut.</p></details>
       <details class="rv"><summary>¿Dónde es el workshop?</summary><p>Online y en vivo por Google Meet. Además, queda grabado para los inscritos. El enlace de acceso te llega por WhatsApp después de confirmar tu pago.</p></details>
       <details class="rv"><summary>¿Dan certificado?</summary><p>Sí, recibes un certificado de participación.</p></details>
-      <details class="rv"><summary>¿Hasta cuándo puedo inscribirme?</summary><p>Preventa a $9 hasta el viernes 18 de diciembre. Últimos días de inscripción del 18 al 20 de diciembre a $15. El 20 de diciembre cierran las inscripciones.</p></details>
+      <details class="rv"><summary>¿Hasta cuándo puedo inscribirme?</summary><p>Preventa a $9 hasta el viernes 18 de diciembre. Últimos días de inscripción del 18 al 20 de diciembre a $10. El 20 de diciembre cierran las inscripciones.</p></details>
       <details class="rv"><summary>¿Cómo reservo y cancelo?</summary><p>Escríbeme la palabra <strong>PLAY</strong> por WhatsApp al <a href="https://wa.me/584228822885?text=PLAY" target="_blank" rel="noopener"><strong>0422-8822885</strong></a>. Ahí recibes los datos de pago móvil o Binance (o coordinamos en efectivo) y te confirmo tu cupo.</p></details>
       <details class="rv"><summary>Mi negocio es de servicios, ¿me sirve?</summary><p>¡Claro! Es para emprendedores que venden productos o servicios. Lo que aprendes aplica a cualquier marca que quiera verse profesional en redes.</p></details>
     </div>
@@ -667,14 +667,14 @@
     } else if (now < CLOSE){
       $('badge').textContent = 'Últimos días de inscripción';
       $('price-old').style.display = 'none';
-      $('price-now').innerHTML = '<sup>$</sup>15';
+      $('price-now').innerHTML = '<sup>$</sup>10';
       $('price-note').textContent = 'Del 18 al 20 de diciembre';
       $('cd-label').textContent = 'Las inscripciones cierran en';
       $('topbar').innerHTML = '⏳ Últimos días: inscripciones cierran en <span>'+short+'</span>';
     } else {
       $('badge').textContent = 'Inscripciones cerradas';
       $('price-old').style.display = 'none';
-      $('price-now').innerHTML = '<sup>$</sup>15';
+      $('price-now').innerHTML = '<sup>$</sup>10';
       $('price-note').textContent = 'Las inscripciones cerraron el 20 de diciembre';
       $('cd-box').style.display = 'none';
       $('topbar').style.display = 'none';
